@@ -1,0 +1,5 @@
+/dist/
+/node_modules/
+/content/tests/*/sources/
+/private/
+.DS_Store

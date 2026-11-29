@@ -1,0 +1,102 @@
+[
+  {
+    "id": "everyday",
+    "title": "Alltag & Freizeit",
+    "tasks": [
+      {
+        "title": "Ein Nachmittag im Repair-Café",
+        "situation": "Sie waren am Samstag zum ersten Mal in einem Repair-Café. Dort können Besucher kaputte Dinge gemeinsam reparieren. Ihre Freundin Lena wollte mitkommen, musste aber arbeiten. Schreiben Sie Lena eine E-Mail.",
+        "points": ["Beschreiben Sie, was Sie dort repariert haben.", "Erklären Sie, warum Ihnen der Besuch gefallen hat.", "Schlagen Sie vor, wann Sie gemeinsam hingehen könnten."],
+        "example": "Liebe Lena,\n\nschade, dass du am Samstag arbeiten musstest! Ich war trotzdem im Repair-Café und habe meine alte Schreibtischlampe mitgenommen. Ein netter Mann hat mir gezeigt, wie man das kaputte Kabel austauscht. Jetzt funktioniert die Lampe wieder! Besonders gut fand ich, dass alle ihr Werkzeug geteilt haben. Außerdem habe ich dabei etwas gelernt und musste keine neue Lampe kaufen. Hast du am nächsten Samstag Zeit? Wir könnten uns um zwei Uhr vor dem Café treffen. Du kannst gern deinen kaputten Toaster mitbringen.\n\nLiebe Grüße\nMara"
+      },
+      {
+        "title": "Ein autofreier Sonntag",
+        "situation": "In Ihrer Stadt wird über einen autofreien Sonntag im Zentrum diskutiert. Im Forum der Lokalzeitung lesen Sie diesen Beitrag.",
+        "quote": "Sonntags sollten die Straßen im Zentrum den Fußgängern und Radfahrern gehören. Dann wäre es dort ruhiger und Kinder hätten mehr Platz. Wer unbedingt mit dem Auto fahren muss, kann am Stadtrand parken.",
+        "points": ["Schreiben Sie Ihre Meinung zum Thema und begründen Sie sie."],
+        "example": "Ich finde einen autofreien Sonntag im Zentrum sinnvoll. Wenn weniger Autos unterwegs sind, können Familien dort entspannter spazieren gehen. Außerdem wäre es schön, auf dem Marktplatz zu sitzen, ohne ständig Motoren zu hören. Allerdings können manche Menschen keine langen Strecken zu Fuß gehen. Deshalb sollte die Stadt an diesem Tag zusätzliche Busse einsetzen. Für Menschen mit Behinderung könnte es Ausnahmen geben. Ich würde den Vorschlag zuerst einmal im Monat ausprobieren. Danach kann man die Bewohner fragen, ob sich die Situation verbessert hat."
+      },
+      {
+        "title": "Ein Termin in der Bibliothek",
+        "situation": "Frau Albrecht von der Stadtbibliothek hat Sie für Mittwoch zu einer Einführung in die digitale Bibliothek eingeladen. Sie können an diesem Tag nicht kommen.",
+        "points": ["Schreiben Sie Frau Albrecht eine E-Mail. Entschuldigen Sie sich höflich und erklären Sie, warum Sie nicht teilnehmen können."],
+        "example": "Sehr geehrte Frau Albrecht,\n\nvielen Dank für Ihre Einladung. Leider kann ich am Mittwoch nicht an der Einführung teilnehmen, weil ich kurzfristig eine Kollegin vertreten muss. Bitte entschuldigen Sie meine Absage. Über einen neuen Termin würde ich mich sehr freuen.\n\nMit freundlichen Grüßen\nMara Weber"
+      }
+    ]
+  },
+  {
+    "id": "work-learning",
+    "title": "Arbeit & Lernen",
+    "tasks": [
+      {
+        "title": "Der erste Tag im neuen Betrieb",
+        "situation": "Sie haben diese Woche eine neue Stelle angefangen. Ihr Freund Samir hat Ihnen vor dem ersten Arbeitstag viel Glück gewünscht. Schreiben Sie ihm, wie der Start gelaufen ist.",
+        "points": ["Beschreiben Sie, wie Ihre neuen Kollegen Sie begrüßt haben.", "Erklären Sie, welche Aufgabe Ihnen am besten gefallen hat.", "Schlagen Sie ein Treffen vor, bei dem Sie mehr erzählen können."],
+        "example": "Lieber Samir,\n\ndanke für deine Nachricht vor meinem ersten Arbeitstag! Am Montag war ich zuerst ziemlich nervös. Meine neuen Kollegen haben mich aber gleich zum Frühstück eingeladen und mir die Werkstatt gezeigt. Am besten hat mir gefallen, dass ich schon am Nachmittag meinem Kollegen bei einer Reparatur helfen durfte. Dabei habe ich mehr gelernt als beim Lesen der Anleitung. Möchtest du am Freitag mit mir essen gehen? Um sieben hätte ich Zeit. Dann erzähle ich dir auch, was bei der Reparatur schiefgelaufen ist.\n\nViele Grüße\nLeo"
+      },
+      {
+        "title": "Lernen per Video",
+        "situation": "Eine Volkshochschule fragt in ihrem Onlineforum, ob sie mehr Kurse per Video anbieten soll. Sie lesen folgenden Beitrag.",
+        "quote": "Für mich sind Videokurse ideal. Ich arbeite bis spät und spare mir so den Weg zur Schule. Wenn ich etwas nicht verstehe, kann ich mir die Aufnahme später noch einmal ansehen.",
+        "points": ["Schreiben Sie Ihre Meinung zum Thema und begründen Sie sie."],
+        "example": "Für mich sind Videokurse praktisch, weil ich nach der Arbeit oft wenig Zeit habe. Besonders hilfreich finde ich Aufnahmen, die ich anhalten kann, um mir etwas zu notieren. Trotzdem lerne ich eine Sprache lieber mit anderen Menschen in einem Raum. In meinem letzten Onlinekurs haben viele ihre Kamera ausgeschaltet, und es war schwer, ins Gespräch zu kommen. Deshalb würde ich einen Kurs mit beiden Möglichkeiten wählen. Die Grammatik könnten wir online üben, während wir uns einmal pro Woche zum Sprechen treffen."
+      },
+      {
+        "title": "Das Gespräch mit dem Ausbilder",
+        "situation": "Ihr Ausbilder, Herr Peters, hat Sie für Donnerstag zu einem Gespräch über Ihre erste Arbeitswoche eingeladen. Sie können zu dieser Uhrzeit nicht kommen.",
+        "points": ["Schreiben Sie Herrn Peters eine E-Mail. Entschuldigen Sie sich höflich und erklären Sie, warum Sie den Termin nicht wahrnehmen können."],
+        "example": "Sehr geehrter Herr Peters,\n\nbitte entschuldigen Sie, dass ich am Donnerstag nicht zu unserem Gespräch kommen kann. Zur gleichen Zeit habe ich einen Arzttermin, auf den ich schon länger warte. Am Freitag bin ich den ganzen Vormittag im Betrieb. Wäre dann ein Gespräch möglich?\n\nMit freundlichen Grüßen\nLeo Braun"
+      }
+    ]
+  },
+  {
+    "id": "city-mobility",
+    "title": "Stadt & Mobilität",
+    "tasks": [
+      {
+        "title": "Unterwegs mit dem Leihrad",
+        "situation": "Sie haben am Wochenende die neue Fahrradstation am Bahnhof ausprobiert. Ihr Freund Jonas überlegt, auch ein Rad zu leihen. Schreiben Sie ihm von Ihrer Erfahrung.",
+        "points": ["Beschreiben Sie, wohin Sie mit dem Rad gefahren sind.", "Erklären Sie, warum Sie die Fahrradstation weiterempfehlen würden.", "Schlagen Sie eine gemeinsame Radtour vor."],
+        "example": "Hallo Jonas,\n\nam Sonntag habe ich am Bahnhof ein Rad ausgeliehen und bin damit bis zum See gefahren. Der Weg am Fluss entlang war sehr schön, und am See habe ich eine lange Pause gemacht. Ich kann dir die Station empfehlen, weil das Ausleihen unkompliziert war. Außerdem musste ich das Rad nicht zum Bahnhof zurückbringen. Am See gibt es nämlich auch eine Station. Wollen wir nächsten Sonntag zusammen dorthin fahren? Wenn das Wetter gut ist, können wir unterwegs ein Picknick machen.\n\nViele Grüße\nNico"
+      },
+      {
+        "title": "Busse auch spät am Abend?",
+        "situation": "Im Onlineforum Ihrer Stadt wird diskutiert, ob nachts mehr Busse fahren sollen. Sie lesen folgenden Beitrag.",
+        "quote": "Nach zehn Uhr fahren die Busse bei uns fast gar nicht mehr. Wer spät arbeitet oder abends Freunde besucht, braucht deshalb ein Auto. Ich finde, die Stadt sollte wenigstens am Wochenende mehr Nachtbusse anbieten.",
+        "points": ["Schreiben Sie Ihre Meinung zum Thema und begründen Sie sie."],
+        "example": "Ich bin für mehr Busse am Abend. Viele Menschen arbeiten zum Beispiel im Krankenhaus oder in Restaurants und kommen erst spät nach Hause. Für sie wäre eine sichere Verbindung jeden Tag hilfreich. Auch Jugendliche könnten am Wochenende länger bei Freunden bleiben, ohne dass ihre Eltern sie abholen müssen. Natürlich kostet das Geld. Deshalb würde ich zunächst auf den wichtigsten Strecken einen kleinen Bus pro Stunde einsetzen. Wenn viele Menschen das Angebot nutzen, kann die Stadt später auch andere Stadtteile besser verbinden."
+      },
+      {
+        "title": "Die Führung im Rathaus",
+        "situation": "Herr Demir vom Bürgerbüro hat für Sie einen Platz bei einer Führung durch das Rathaus reserviert. Sie können an diesem Termin nicht teilnehmen.",
+        "points": ["Schreiben Sie Herrn Demir eine E-Mail. Entschuldigen Sie sich höflich und erklären Sie, warum Sie nicht kommen können."],
+        "example": "Sehr geehrter Herr Demir,\n\nvielen Dank, dass Sie einen Platz für mich reserviert haben. Leider kann ich am Freitag nicht zur Führung kommen, weil ich meine Tochter vom Bahnhof abholen muss. Bitte entschuldigen Sie die kurzfristige Absage. Gerne würde ich an einer späteren Führung teilnehmen.\n\nMit freundlichen Grüßen\nNico Hahn"
+      }
+    ]
+  },
+  {
+    "id": "community",
+    "title": "Nachbarschaft & Umwelt",
+    "tasks": [
+      {
+        "title": "Ein Garten für das ganze Viertel",
+        "situation": "Sie haben bei der Eröffnung eines Gemeinschaftsgartens geholfen. Ihre Freundin Aylin wohnt in der Nähe, hat aber noch nichts davon gehört. Schreiben Sie ihr eine E-Mail.",
+        "points": ["Beschreiben Sie, was Sie bei der Eröffnung gemacht haben.", "Erklären Sie, warum Sie wieder mithelfen möchten.", "Laden Sie Aylin zum nächsten Gartentag ein und nennen Sie Zeit und Ort."],
+        "example": "Liebe Aylin,\n\nhast du vom neuen Gemeinschaftsgarten gehört? Bei der Eröffnung am Samstag habe ich mit zwei Nachbarn ein Beet gebaut und danach Tomaten gepflanzt. Ich möchte wieder mithelfen, weil ich zu Hause keinen Balkon habe und gern lerne, wie man Gemüse anbaut. Außerdem war die Stimmung sehr freundlich. Hast du Lust mitzukommen? Der nächste Gartentag ist am Sonntag um elf. Wir treffen uns am Eingang hinter der Bäckerei in der Lindenstraße. Wenn du magst, bring ein paar Kräuter zum Pflanzen mit.\n\nLiebe Grüße\nEva"
+      },
+      {
+        "title": "Leihen statt kaufen",
+        "situation": "Ihre Stadt plant einen Ort, an dem man Werkzeuge und Haushaltsgeräte ausleihen kann. Im Stadtforum lesen Sie diesen Beitrag.",
+        "quote": "Viele kaufen eine Bohrmaschine und benutzen sie nur einmal im Jahr. Eine gemeinsame Ausleihe spart Geld und Platz. Ich würde dort gern auch Dinge abgeben, die ich selbst nicht mehr brauche.",
+        "points": ["Schreiben Sie Ihre Meinung zum Thema und begründen Sie sie."],
+        "example": "Ich würde eine solche Ausleihe gern nutzen. Letztes Jahr habe ich zum Beispiel für meinen Umzug eine Sackkarre gekauft. Seitdem steht sie im Keller und nimmt Platz weg. Bei einer Ausleihe könnten viele Menschen dieselbe Karre benutzen. Allerdings sollte es klare Regeln geben, damit alle die Geräte pünktlich und sauber zurückbringen. Ich finde auch wichtig, dass jemand bei der Abholung erklärt, wie man die Geräte sicher benutzt. Samstags sollte die Ausleihe geöffnet sein, weil viele Leute dann Zeit für Reparaturen haben."
+      },
+      {
+        "title": "Ein Treffen mit der Hausverwaltung",
+        "situation": "Frau Richter von der Hausverwaltung möchte mit Ihnen über die Nutzung des Fahrradkellers sprechen. Der vorgeschlagene Termin passt Ihnen nicht.",
+        "points": ["Schreiben Sie Frau Richter eine E-Mail. Entschuldigen Sie sich höflich und erklären Sie, warum Sie an dem Termin verhindert sind."],
+        "example": "Sehr geehrte Frau Richter,\n\nleider kann ich am Dienstag nicht zu unserem Gespräch kommen, weil ich an diesem Nachmittag beruflich unterwegs bin. Bitte entschuldigen Sie, dass ich Ihnen erst heute Bescheid gebe. Hätten Sie am Donnerstag nach 16 Uhr Zeit?\n\nMit freundlichen Grüßen\nEva Neumann"
+      }
+    ]
+  }
+]

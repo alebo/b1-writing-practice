@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7fc">
+  <meta name="description" content="Trainiere alle drei Schreibaufgaben für das Goethe-Zertifikat B1. Mit eigenen Übungsaufgaben, Mustertexten und 60-Minuten-Simulation.">
+  <title>Schreibstudio · Deutsch B1</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="studio.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">S.</span><span>Schreibstudio</span></div>
+      <span class="header-level">Deutsch <strong>B1</strong></span>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="intro" aria-labelledby="page-title">
+      <div class="intro-copy">
+        <p class="eyebrow">GOETHE-ZERTIFIKAT B1</p>
+        <h1 id="page-title">Schreiben üben<span>.</span></h1>
+        <p>Drei Aufgaben, vom Schreiben an Freunde bis zur formellen E-Mail. Übe in deinem Tempo oder simuliere die Prüfung.</p>
+      </div>
+      <div class="intro-format" aria-label="Prüfungsformat">
+        <div><strong>3</strong><span>Aufgaben</span></div>
+        <div><strong>60</strong><span>Minuten</span></div>
+      </div>
+    </section>
+
+    <div class="toolbar">
+      <div class="mode-picker" role="group" aria-label="Übungsmodus">
+        <button type="button" data-mode="practice" aria-pressed="true">Freies Üben</button>
+        <button type="button" data-mode="exam" aria-pressed="false">Prüfungssimulation</button>
+      </div>
+      <label class="set-picker">Übungssatz<select id="set"></select></label>
+    </div>
+
+    <div id="exam-bar" class="exam-bar" hidden>
+      <div><strong id="exam-title"></strong><p id="exam-description"></p></div>
+      <div class="exam-actions">
+        <span id="timer" role="timer" aria-label="Verbleibende Zeit">60:00</span>
+        <button type="button" class="primary" id="exam-action"></button>
+      </div>
+    </div>
+
+    <div class="workspace" id="workspace">
+      <aside class="sidebar">
+        <h2>Aufgaben</h2>
+        <nav aria-label="Aufgaben" id="tasks"></nav>
+        <p class="progress" id="progress"></p>
+      </aside>
+      <div class="work-area">
+        <section class="panel prompt" aria-labelledby="task-title">
+          <div class="prompt-meta"><span id="task-kind"></span><span id="task-target"></span></div>
+          <h2 id="task-title" tabindex="-1"></h2>
+          <p id="situation"></p>
+          <blockquote id="quote" hidden></blockquote>
+          <ul id="points"></ul>
+        </section>
+
+        <section class="panel editor" aria-labelledby="editor-title">
+          <div class="editor-top">
+            <h2 id="editor-title"><label for="answer">Dein Text</label></h2>
+            <span id="word-count"></span>
+          </div>
+          <textarea id="answer" rows="9" placeholder="Schreibe hier deine Antwort …" spellcheck="false" autocomplete="off" autocapitalize="off" autocorrect="off" aria-describedby="task-target"></textarea>
+          <div class="editor-footer">
+            <span id="save-note" role="status"></span>
+            <button type="button" class="secondary" id="next-task">Nächste Aufgabe</button>
+          </div>
+        </section>
+
+        <section class="panel review" id="review" aria-labelledby="review-title">
+          <div class="review-heading">
+            <h2 id="review-title">Text überprüfen</h2>
+            <button type="button" class="secondary" id="download">Texte herunterladen</button>
+          </div>
+          <details>
+            <summary>Checkliste</summary>
+            <ul id="checklist"></ul>
+          </details>
+          <details>
+            <summary>Mustertext ansehen</summary>
+            <p class="example" id="example"></p>
+          </details>
+        </section>
+      </div>
+    </div>
+    <p id="announcement" class="sr-only" role="status"></p>
+  </main>
+  <footer class="shell site-footer">
+    <p>Eigenständiges Übungsangebot für Deutsch B1.</p>
+    <a href="https://bfu.goethe.de/b1_mod/schreiben.php">Offizieller Goethe-Modellsatz</a>
+  </footer>
+</body>
+</html>
