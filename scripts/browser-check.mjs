@@ -43,6 +43,21 @@ try {
   const practice = page.getByRole('button', { name: 'Freies Üben', exact: true });
   const review = page.getByRole('region', { name: 'Text überprüfen' });
   await page.goto(url);
+  const setPicker = page.getByLabel('Übungssatz');
+  const startSimulation = page.getByRole('button', { name: 'Simulation starten' });
+  await startSimulation.waitFor();
+  assert.equal(await setPicker.inputValue(), 'simulation-1');
+  assert.deepEqual(
+    (await setPicker.locator('option').allTextContents()).slice(0, 5),
+    ['Simulation 1', 'Simulation 2', 'Simulation 3', 'Simulation 4', 'Simulation 5'],
+  );
+  await setPicker.selectOption('simulation-5');
+  await startSimulation.click();
+  await page.getByRole('heading', { name: 'Eine Freundin um Hilfe bitten' }).waitFor();
+  await page.getByRole('button', { name: /Aufgabe 3 Formelle E-Mail/ }).click();
+  await page.getByRole('heading', { name: 'Sich bedanken und um Rücksendung bitten' }).waitFor();
+  await practice.click();
+  await setPicker.selectOption('everyday');
   await page.getByRole('heading', { name: 'Ein Nachmittag im Repair-Café' }).waitFor();
   assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
   await text.fill('Hallo Lena!');

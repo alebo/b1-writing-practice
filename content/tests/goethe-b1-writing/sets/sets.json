@@ -1,5 +1,170 @@
 [
   {
+    "id": "simulation-1",
+    "title": "Simulation 1",
+    "tasks": [
+      {
+        "title": "Von einem Ausflug erzählen",
+        "situation": "Sie haben am Wochenende mit Ihrer Deutschgruppe einen Ausflug gemacht. Ihre Freundin Mila konnte nicht mitkommen.",
+        "points": [
+          "Erzählen Sie, wohin Sie gefahren sind und was Sie dort unternommen haben.",
+          "Erklären Sie, was Ihnen am besten gefallen hat und warum.",
+          "Schlagen Sie Mila einen gemeinsamen Ausflug vor."
+        ],
+        "example": "Liebe Mila,\n\nschade, dass du am Samstag nicht mitkommen konntest! Wir sind mit dem Zug nach Potsdam gefahren und haben dort den Park Sanssouci besucht. Danach haben wir in einem kleinen Café Kuchen gegessen. Am besten hat mir die Führung im Park gefallen, weil unsere Stadtführerin viele lustige Geschichten erzählt hat. Außerdem konnte ich dabei gut mein Deutsch üben. Hast du nächsten Sonntag Zeit? Wir könnten zusammen nach Potsdam fahren und dort am See spazieren gehen. Ich kenne jetzt einen schönen Weg.\n\nLiebe Grüße\nLina"
+      },
+      {
+        "title": "Smartphones in der Schule",
+        "situation": "Sie lesen im Onlineforum einen Beitrag von Jana.",
+        "quote": "Im Unterricht schauen viele heimlich aufs Handy. Meine Schule will Smartphones deshalb ganz verbieten. Dabei benutzen wir sie manchmal auch, um Wörter nachzuschlagen oder gemeinsam Aufgaben zu lösen.",
+        "points": [
+          "Nehmen Sie Stellung und begründen Sie Ihre Meinung. Wenn es passt, geben Sie ein Beispiel."
+        ],
+        "example": "Ich verstehe, warum Janas Schule Handys im Unterricht verbieten möchte. Wenn dauernd Nachrichten kommen, können sich viele schlecht konzentrieren. Ein vollständiges Verbot finde ich aber zu streng. In meinem Deutschkurs benutzen wir das Handy manchmal als Wörterbuch. Das geht schnell und hilft uns, selbstständig zu arbeiten. Meiner Meinung nach sollten die Geräte normalerweise in der Tasche bleiben. Wenn die Lehrkraft sie für eine Aufgabe erlaubt, darf man sie herausholen. So kann die Klasse die Vorteile nutzen und trotzdem in Ruhe lernen."
+      },
+      {
+        "title": "Ein Vorstellungsgespräch verschieben",
+        "situation": "Frau Berger hat Sie für Dienstag zu einem Vorstellungsgespräch eingeladen. Sie haben an diesem Tag bereits einen wichtigen Termin.",
+        "points": [
+          "Entschuldigen Sie sich, nennen Sie den Grund und bitten Sie Frau Berger um einen neuen Termin. Geben Sie an, wann Sie Zeit hätten."
+        ],
+        "example": "Sehr geehrte Frau Berger,\n\nvielen Dank für Ihre Einladung. Bitte entschuldigen Sie, dass ich am Dienstag wegen eines wichtigen Arzttermins nicht kommen kann. Wäre ein neuer Termin möglich? Am Mittwoch oder Donnerstag hätte ich jeweils ab 14 Uhr Zeit.\n\nMit freundlichen Grüßen\nLina Weber"
+      }
+    ]
+  },
+  {
+    "id": "simulation-2",
+    "title": "Simulation 2",
+    "tasks": [
+      {
+        "title": "Zu einer Feier einladen",
+        "situation": "Sie sind vor Kurzem umgezogen und planen eine kleine Einweihungsfeier. Sie möchten Ihren Freund Ben einladen.",
+        "points": [
+          "Beschreiben Sie kurz Ihre neue Wohnung.",
+          "Laden Sie Ben ein und nennen Sie Ort und Zeit der Feier.",
+          "Bitten Sie ihn, etwas mitzubringen, und erklären Sie, warum Sie es brauchen."
+        ],
+        "example": "Lieber Ben,\n\nich bin endlich umgezogen! Meine neue Wohnung ist klein, aber sehr hell und hat einen Balkon. Das möchte ich mit ein paar Freunden feiern. Komm doch am Samstag um 18 Uhr zu mir in die Gartenstraße 12. Ich wohne im zweiten Stock. Könntest du bitte zwei Klappstühle mitbringen? Im Moment habe ich nur vier Stühle, und sonst können sich beim Essen nicht alle hinsetzen. Für Getränke und etwas zu essen sorge ich. Sag mir bitte kurz Bescheid, ob du kommen kannst.\n\nViele Grüße\nMia"
+      },
+      {
+        "title": "Bus und Bahn oder eigenes Auto?",
+        "situation": "Sie lesen im Onlineforum einen Beitrag von Cem.",
+        "quote": "Seit es bei uns eine direkte Buslinie gibt, fahre ich meistens mit dem Bus zur Arbeit. Meine Schwester lebt auf dem Land und kommt abends ohne Auto kaum nach Hause. Bevor man die Parkgebühren in der Stadt erhöht, sollte man deshalb auch die Busverbindungen vom Umland verbessern.",
+        "points": [
+          "Nehmen Sie Stellung und begründen Sie Ihre Meinung. Wenn es passt, geben Sie ein Beispiel."
+        ],
+        "example": "Ich fahre lieber mit Bus und Bahn, wenn es eine gute Verbindung gibt. Auf dem Weg zur Arbeit kann ich lesen, und ich muss keinen Parkplatz suchen. Auf dem Land ist die Situation aber oft anders. Meine Eltern wohnen in einem Dorf, in dem abends nur noch ein Bus fährt. Wenn sie ihn verpassen, müssen sie ein Taxi nehmen. Deshalb finde ich Cems Vorschlag sinnvoll. Die Stadt sollte zuerst bessere Verbindungen ins Umland anbieten. Dann können mehr Leute das Auto stehen lassen."
+      },
+      {
+        "title": "Informationen zu einem Sprachkurs erfragen",
+        "situation": "In einer Anzeige haben Sie von einem B1-Abendkurs gelesen. Sie arbeiten bis 18 Uhr und möchten wissen, ob der Kurs für Sie infrage kommt.",
+        "points": [
+          "Schreiben Sie an die Sprachschule. Fragen Sie nach den Unterrichtszeiten, dem Preis und der Anmeldefrist."
+        ],
+        "example": "Sehr geehrte Damen und Herren,\n\nich interessiere mich für Ihren B1-Abendkurs. Da ich bis 18 Uhr arbeite, möchte ich wissen, wann der Unterricht beginnt und endet. Könnten Sie mir bitte auch mitteilen, wie viel der Kurs kostet und bis wann ich mich anmelden kann?\n\nMit freundlichen Grüßen\nMia Roth"
+      }
+    ]
+  },
+  {
+    "id": "simulation-3",
+    "title": "Simulation 3",
+    "tasks": [
+      {
+        "title": "Eine Verabredung verschieben",
+        "situation": "Ihre Freundin Lea hat Karten für ein Konzert besorgt. Sie haben zugesagt, müssen an diesem Abend aber unerwartet arbeiten.",
+        "points": [
+          "Bedanken Sie sich für die Karte und erklären Sie, warum Sie nicht kommen können.",
+          "Machen Sie einen Vorschlag, was Lea mit Ihrer Karte machen könnte.",
+          "Schlagen Sie einen anderen Termin vor und sagen Sie, was Sie dann gemeinsam unternehmen könnten."
+        ],
+        "example": "Liebe Lea,\n\nvielen Dank, dass du mir eine Karte für das Konzert besorgt hast. Leider muss ich an diesem Abend arbeiten, weil eine Kollegin krank geworden ist und ich ihre Schicht übernehmen soll. Vielleicht hat deine Schwester Lust, mit dir hinzugehen. Du kannst ihr gerne meine Karte geben. Schade, dass wir uns diesmal nicht sehen! Hast du am nächsten Freitag Zeit? Wir könnten zusammen ins Kino gehen und danach noch etwas trinken. Ich würde mich freuen. Schreib mir, ob es bei dir klappt.\n\nLiebe Grüße\nNora"
+      },
+      {
+        "title": "Gesund essen bei wenig Zeit und Geld",
+        "situation": "Sie lesen im Onlineforum einen Beitrag von Elena.",
+        "quote": "Nach der Arbeit bestelle ich oft Essen, weil ich müde bin. Meine Freunde sagen, ich sollte öfter selbst kochen. Für eine Person bleiben aber oft Zutaten übrig, und am Ende werfe ich Lebensmittel weg.",
+        "points": [
+          "Nehmen Sie Stellung und begründen Sie Ihre Meinung. Wenn es passt, geben Sie ein Beispiel."
+        ],
+        "example": "Ich kann verstehen, dass Elena nach der Arbeit keine Lust mehr zum Kochen hat. Trotzdem finde ich, dass man auch mit wenig Zeit günstig und gesund essen kann. Ich koche sonntags oft eine große Portion Gemüsesuppe und friere einen Teil ein. Unter der Woche muss ich sie dann nur noch warm machen. Tiefkühlgemüse ist ebenfalls praktisch, weil man nur so viel nimmt, wie man braucht. Natürlich bestelle ich mir manchmal auch etwas. Für den Alltag hilft mir aber ein einfacher Plan für zwei oder drei Gerichte."
+      },
+      {
+        "title": "Eine Anmeldung stornieren",
+        "situation": "Sie haben einen Wochenendkurs bei Herrn Wagner gebucht und bereits bezahlt. Aus familiären Gründen können Sie nicht teilnehmen.",
+        "points": [
+          "Sagen Sie Ihre Teilnahme ab, entschuldigen Sie sich und fragen Sie, ob Sie die Kursgebühr zurückbekommen können."
+        ],
+        "example": "Sehr geehrter Herr Wagner,\n\nleider kann ich aus familiären Gründen nicht am Wochenendkurs teilnehmen. Bitte stornieren Sie meine Anmeldung und entschuldigen Sie die kurzfristige Absage. Die Kursgebühr habe ich bereits überwiesen. Könnten Sie mir bitte mitteilen, ob eine Rückerstattung möglich ist?\n\nMit freundlichen Grüßen\nNora Bauer"
+      }
+    ]
+  },
+  {
+    "id": "simulation-4",
+    "title": "Simulation 4",
+    "tasks": [
+      {
+        "title": "Einen Kurs empfehlen",
+        "situation": "Sie haben einen Kochkurs besucht. Ihr Freund Tarek sucht ein neues Hobby und hat Sie nach Ihren Erfahrungen gefragt.",
+        "points": [
+          "Beschreiben Sie, was Sie im Kurs gelernt haben.",
+          "Erklären Sie, warum der Kurs zu Tarek passen könnte.",
+          "Geben Sie ihm einen Tipp zur Anmeldung oder Vorbereitung."
+        ],
+        "example": "Lieber Tarek,\n\ndu hast mich nach dem Kochkurs gefragt. Wir haben dort gelernt, wie man frische Nudeln selbst macht und eine einfache Tomatensoße kocht. Am Schluss haben wir alle zusammen gegessen. Ich glaube, der Kurs würde dir gefallen, weil du gern italienisch isst und dort nette Leute kennenlernen kannst. Du brauchst keine Erfahrung. Melde dich am besten schon diese Woche über die Webseite der Volkshochschule an, denn die Plätze sind schnell weg. Bring zum ersten Termin eine Schürze und eine Dose für Reste mit.\n\nViele Grüße\nJonas"
+      },
+      {
+        "title": "Arbeiten von zu Hause",
+        "situation": "Sie lesen im Onlineforum einen Beitrag von David.",
+        "quote": "Im Homeoffice spare ich jeden Tag eine Stunde Fahrt und kann mehr Zeit mit meiner Familie verbringen. Abends fällt es mir aber schwer, den Laptop zuzuklappen. Mein Team möchte deshalb feste Bürotage einführen.",
+        "points": [
+          "Nehmen Sie Stellung und begründen Sie Ihre Meinung. Wenn es passt, geben Sie ein Beispiel."
+        ],
+        "example": "Für mich ist Homeoffice an einigen Tagen pro Woche eine gute Lösung. Wenn ich zu Hause arbeite, spare ich den Weg und kann mich bei ruhigen Aufgaben besser konzentrieren. Mir fehlt aber der direkte Kontakt mit den Kollegen. Manchmal dauert es lange, bis eine kleine Frage per Chat geklärt ist. Deshalb finde ich feste Bürotage sinnvoll. Das Team kann diese Tage für Besprechungen nutzen. Zu Hause würde ich eine feste Feierabendzeit einplanen und danach den Laptop wegpacken. So bleibt genug Zeit für das Privatleben."
+      },
+      {
+        "title": "Eine beschädigte Lieferung melden",
+        "situation": "Sie haben bei einem Onlinehändler eine Schreibtischlampe bestellt. Beim Auspacken haben Sie einen Riss am Lampenschirm entdeckt.",
+        "points": [
+          "Schreiben Sie dem Kundenservice. Beschreiben Sie den Mangel, bitten Sie um Ersatz und fragen Sie, wie Sie die beschädigte Lampe zurückschicken sollen."
+        ],
+        "example": "Sehr geehrte Damen und Herren,\n\nbei der gelieferten Schreibtischlampe habe ich beim Auspacken einen Riss im Lampenschirm entdeckt. Bitte schicken Sie mir eine Ersatzlampe. Können Sie mir außerdem mitteilen, wie ich die beschädigte Lampe zurückschicken soll? Vielen Dank für Ihre Hilfe.\n\nMit freundlichen Grüßen\nJonas Klein"
+      }
+    ]
+  },
+  {
+    "id": "simulation-5",
+    "title": "Simulation 5",
+    "tasks": [
+      {
+        "title": "Eine Freundin um Hilfe bitten",
+        "situation": "Ihre Katze ist gestern weggelaufen. Ihre Freundin Nora wohnt in der Nähe und kennt das Tier.",
+        "points": [
+          "Beschreiben Sie, wann und wo Sie die Katze zuletzt gesehen haben.",
+          "Erzählen Sie, was Sie bei der Suche schon unternommen haben.",
+          "Bitten Sie Nora um konkrete Hilfe und schlagen Sie vor, wann Sie sich treffen können."
+        ],
+        "example": "Liebe Nora,\n\nmeine Katze Mimi ist seit gestern verschwunden. Ich habe sie gegen sieben Uhr abends zum letzten Mal hinter unserem Haus am Fahrradschuppen gesehen. Seitdem habe ich im Hof und im Park gesucht. Außerdem habe ich bei den Nachbarn geklingelt und ein Foto in unsere Hausgruppe geschickt. Könntest du bitte in deinem Keller nachsehen? Mimi versteckt sich gern an ruhigen Orten und kennt deine Stimme. Wenn du Zeit hast, können wir uns heute um 18 Uhr vor meiner Haustür treffen und zusammen weitersuchen.\n\nLiebe Grüße\nEva"
+      },
+      {
+        "title": "Freiwillig im Stadtteil helfen",
+        "situation": "Sie lesen im Onlineforum einen Beitrag von Aylin.",
+        "quote": "Unser Jugendzentrum sucht Freiwillige, die Kindern bei den Hausaufgaben helfen. Ich würde gern mitmachen, kann aber wegen meiner Ausbildung nur unregelmäßig kommen. Manche finden, dass auch gelegentliche Hilfe wertvoll ist. Andere sagen, die Kinder brauchen feste Bezugspersonen.",
+        "points": [
+          "Nehmen Sie Stellung und begründen Sie Ihre Meinung. Wenn es passt, geben Sie ein Beispiel."
+        ],
+        "example": "Ich finde, dass auch gelegentliche Hilfe wertvoll ist. Wer eine Ausbildung macht oder im Schichtdienst arbeitet, kann vielleicht keinen festen Termin versprechen. Trotzdem kann diese Person bei einem Fest helfen oder einspringen, wenn jemand krank ist. Für die Hausaufgabenbetreuung sind feste Bezugspersonen aber wichtig. Ein Kind erzählt seine Probleme wahrscheinlich eher jemandem, den es schon kennt. Deshalb würde ich zwei Gruppen bilden. Ein kleines Team kommt jede Woche, und andere Freiwillige helfen bei Bedarf. So können mehr Menschen mitmachen, und die Kinder behalten eine vertraute Person."
+      },
+      {
+        "title": "Sich bedanken und um Rücksendung bitten",
+        "situation": "Sie haben eine Woche bei der Gastfamilie Schneider gewohnt. Nach Ihrer Rückkehr merken Sie, dass Sie Ihr Ladegerät im Gästezimmer vergessen haben.",
+        "points": [
+          "Schreiben Sie Frau Schneider. Bedanken Sie sich für den Aufenthalt, beschreiben Sie, wo das Ladegerät liegen könnte, und bitten Sie um Zusendung. Bieten Sie an, das Porto zu übernehmen."
+        ],
+        "example": "Sehr geehrte Frau Schneider,\n\nvielen Dank für die schöne Woche bei Ihnen. Leider habe ich mein Ladegerät vermutlich im Gästezimmer neben dem Bett liegen lassen. Könnten Sie es mir bitte per Post zuschicken? Die Portokosten übernehme ich selbstverständlich gerne.\n\nMit freundlichen Grüßen\nEva König"
+      }
+    ]
+  },
+  {
     "id": "everyday",
     "title": "Alltag & Freizeit",
     "tasks": [

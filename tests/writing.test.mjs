@@ -42,7 +42,8 @@ test('attempt loading handles valid state and rejects corrupt saves', () => {
 
 test('download pairs each answer with its original task and word count', () => {
   const attempt = { ...newAttempt(), answers: ['Hallo Lena!', '   ', 'Guten Tag'] };
-  const output = exportAttempt(sets[0], attempt, 'exam');
+  const set = sets.find(item => item.id === 'everyday');
+  const output = exportAttempt(set, attempt, 'exam');
   assert.match(output, /Prüfungssimulation/);
   assert.match(output, /Repair-Café[\s\S]*Antwort \(2 Wörter\)\nHallo Lena!/);
   assert.match(output, /autofreier Sonntag[\s\S]*Nicht bearbeitet/);

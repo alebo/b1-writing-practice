@@ -1,6 +1,6 @@
 # Schreibstudio · Deutsch B1
 
-A German-language writing practice app for the adult Goethe-Zertifikat B1 exam. It contains four original practice sets, each with an informal email, a discussion post and a formal email. Free practice offers model texts immediately. The 60-minute simulation reveals them after submission or time expiry. Self-assessment uses the four categories from the [official Goethe model test](https://bfu.goethe.de/b1_mod/schreiben.php). Model texts and checklists support self-review.
+A German-language writing practice app for the adult Goethe-Zertifikat B1 exam. It contains five numbered simulations assembled from rehearsal prompts and four additional practice sets. Each set has an informal email, a discussion post and a formal email. Free practice offers model texts immediately. The 60-minute simulation reveals them after submission or time expiry. Self-assessment uses the four categories from the [official Goethe model test](https://bfu.goethe.de/b1_mod/schreiben.php). Model texts and checklists support self-review.
 
 Drafts are stored in the current browser and kept separate by practice set and mode. Learners can download their texts and the corresponding prompts as a plain text file. The app runs without accounts or a backend.
 
