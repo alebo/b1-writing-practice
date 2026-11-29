@@ -184,8 +184,10 @@ async function start() {
   if (!response.ok) throw new Error('Could not load practice sets.');
   sets = await response.json();
   const selection = initialSelection();
-  mode = selection.mode === 'exam' ? 'exam' : 'practice';
-  set = sets.find(item => item.id === selection.set) ?? sets[0];
+  const openSimulation = new URLSearchParams(location.search).get('mode') === 'exam';
+  mode = openSimulation || selection.mode !== 'practice' ? 'exam' : 'practice';
+  const savedSet = openSimulation && selection.mode !== 'exam' ? undefined : selection.set;
+  set = sets.find(item => item.id === savedSet) ?? sets[0];
   setPicker.replaceChildren(...sets.map(item => new Option(item.title, item.id)));
   setPicker.value = set.id;
   formats.forEach((format, index) => {
@@ -215,6 +217,11 @@ async function start() {
   modeButtons.forEach(button => button.addEventListener('click', () => {
     if (mode === button.dataset.mode) return;
     mode = button.dataset.mode;
+    const url = new URL(location.href);
+    if (url.searchParams.has('mode')) {
+      url.searchParams.delete('mode');
+      history.replaceState(null, '', url);
+    }
     showContext();
   }));
   answer.addEventListener('input', () => {

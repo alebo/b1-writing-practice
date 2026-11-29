@@ -32,8 +32,8 @@
 
     <div class="toolbar">
       <div class="mode-picker" role="group" aria-label="Übungsmodus">
-        <button type="button" data-mode="practice" aria-pressed="true">Freies Üben</button>
-        <button type="button" data-mode="exam" aria-pressed="false">Prüfungssimulation</button>
+        <button type="button" data-mode="practice" aria-pressed="false">Freies Üben</button>
+        <button type="button" data-mode="exam" aria-pressed="true">Prüfungssimulation</button>
       </div>
       <label class="set-picker">Übungssatz<select id="set"></select></label>
     </div>
@@ -46,7 +46,7 @@
       </div>
     </div>
 
-    <div class="workspace" id="workspace">
+    <div class="workspace" id="workspace" hidden>
       <aside class="sidebar">
         <h2>Aufgaben</h2>
         <nav aria-label="Aufgaben" id="tasks"></nav>

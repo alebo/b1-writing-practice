@@ -24,7 +24,7 @@ export const formats = [
     words: 40,
     minutes: 15,
     checks: [
-      'Habe ich mich höflich entschuldigt und den Grund erklärt?',
+      'Habe ich alle Anliegen aus der Aufgabenstellung höflich angesprochen?',
       'Habe ich eine formelle Anrede, die Sie-Form und einen passenden Schlussgruß verwendet?',
     ],
   },
